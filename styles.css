@@ -134,3 +134,5 @@ h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.02em}
 .gal-gcount{font-size:.72rem;font-weight:800;color:var(--blue);background:#F2F4FF;padding:.25rem .7rem;border-radius:100px}
 .gal-ghead p{font-size:.85rem;color:var(--muted);flex:1;min-width:220px;margin:0}
 @media(max-width:720px){.gal-ghead{margin-bottom:.9rem}.gal-group{margin-bottom:2.4rem}}
+.cert-verify{font-size:.76rem;font-weight:800;color:var(--blue);text-decoration:none;margin-top:.25rem}
+.cert-verify:hover{text-decoration:underline}
