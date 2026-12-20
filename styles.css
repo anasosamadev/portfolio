@@ -115,4 +115,5 @@ h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.02em}
  .projects{padding:0 1.25rem 3.5rem}
  .proj-grid,.ba-grid{grid-template-columns:1fr}
  .proj-shots{height:200px}
+ .proj-shots.s img{object-fit:cover;object-position:top}
 }
