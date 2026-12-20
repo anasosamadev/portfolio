@@ -8,8 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../assets/gallery.css">
 </head>
-<body>
+<body class="dir-night">
 <div class="glow g1"></div><div class="glow g2"></div>
 <header class="bar">
   <div class="wrap bar-in">
@@ -42,23 +43,100 @@
     <h2>أعمال <span class="grad">مختارة</span></h2>
     <p>شغل حقيقي لبراندات ومشاريع.</p>
   </div>
-  <article class="work">
-    <div class="work-img">
-      <div class="poster">
-        <div class="p-top"><span class="p-brand">ON RIDE</span><span class="p-tag">هوية سوشيال</span></div>
-        <span class="p-big">الطريق بيفتح</span>
-        <div class="p-bottom"><span>حملة ديسمبر ٢٠٢٦</span><span>١٢ تصميم</span></div>
-      </div>
+    <div class="gal-filters"><button data-f="all" class="on">الكل</button><button data-f="ads" class="">حملات إعلانية</button><button data-f="social" class="">سوشيال ميديا</button><button data-f="tabarak" class="">منتجات تبارك</button><button data-f="logos" class="">لوجوهات وهوية</button><button data-f="concept" class="">كونسبت آرت</button></div>
+    <p class="gal-count"></p>
+    <div class="gal">
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/01.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/02.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/03.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/04.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/05.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/06.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/07.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/08.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/09.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/10.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/11.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/12.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/13.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/14.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/15.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/16.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/17.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/18.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/19.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/20.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/21.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/22.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/23.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/24.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/25.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/26.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/27.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/28.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/29.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/30.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="ads"><img src="../assets/ads/31.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/01.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/02.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/03.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/04.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/05.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/06.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/07.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/08.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/09.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/10.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/11.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/12.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="social"><img src="../assets/social/13.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/01.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/02.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/03.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/04.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/05.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/06.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/07.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/08.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/09.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/10.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/11.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/12.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/13.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/14.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/15.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/16.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/17.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/18.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/19.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/20.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/21.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/22.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/23.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/24.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/25.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/26.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/27.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/28.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/29.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/30.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/31.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/32.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/33.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/34.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/35.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/36.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="tabarak"><img src="../assets/tabarak/37.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/01.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/02.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/03.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/04.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/05.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="logos"><img src="../assets/logos/06.png" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+      <figure class="g-item" data-cat="concept"><img src="../assets/concept/01.jpg" alt="كونسبت آرت" loading="lazy"><figcaption>كونسبت آرت</figcaption></figure>
+      <figure class="g-item" data-cat="concept"><img src="../assets/concept/02.jpg" alt="كونسبت آرت" loading="lazy"><figcaption>كونسبت آرت</figcaption></figure>
     </div>
-    <div class="work-body">
-      <h3>ON RIDE</h3>
-      <p>نظام بصري كامل لبراند تعليم سواقة: لوجو، ألوان، وقوالب بوستات يومية بتحكي رحلة المتدرّب من أول مرة يمسك الدركسيون.</p>
-      <div class="tags"><span>هوية</span><span>سوشيال</span><span>موشن</span></div>
-      <span class="year">٢٠٢٦</span>
-    </div>
-  </article>
-  <div class="slot"><span>+</span> باقي الأعمال في الطريق</div>
-</section>
+  </section>
 
 <section class="wrap about" id="about">
   <h2>بين التصميم <span class="grad">والكود</span></h2>
@@ -73,6 +151,16 @@
   </div>
 </section>
 
+  <section class="wrap certs" id="certs">
+    <div class="sec-head" style="margin-bottom:1.6rem"><div><p class="eyebrow"><span class="dot"></span> التعلم المستمر</p><h2>الشهادات</h2></div></div>
+    <div class="cert-grid">
+      <figure class="cert">
+        <img src="../assets/certs/google.jpg" alt="شهادة Google Cloud — مقدمة في الذكاء الاصطناعي التوليدي" loading="lazy">
+        <figcaption><b>Google Cloud</b><span>مقدمة في الذكاء الاصطناعي التوليدي باستخدام Google Cloud · سبتمبر ٢٠٢٦</span></figcaption>
+      </figure>
+      <div class="cert-slot"><b>+</b><p>مكان شهادة تانية</p><em>هتتحط هنا أول ما توصل</em></div>
+    </div>
+  </section>
 <section class="wrap contact" id="contact">
   <div class="cbox">
     <h2>خلّينا نبدأ <span class="grad">شغلك</span></h2>
@@ -85,5 +173,6 @@
 </section>
 </main>
 <footer class="foot"><div class="wrap foot-in"><span>© ٢٠٢٦ أنس أسامة</span><span>مصمم يبقى مبرمج</span></div></footer>
+<script src="../assets/gallery.js"></script>
 </body>
 </html>
