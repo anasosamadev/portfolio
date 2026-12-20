@@ -136,3 +136,8 @@ h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.02em}
 @media(max-width:720px){.gal-ghead{margin-bottom:.9rem}.gal-group{margin-bottom:2.4rem}}
 .cert-verify{font-size:.76rem;font-weight:800;color:var(--blue);text-decoration:none;margin-top:.25rem}
 .cert-verify:hover{text-decoration:underline}
+/* ---- site project cards ---- */
+.proj-row{display:grid;grid-template-columns:1fr;gap:1.4rem}
+.proj-shots.one{grid-template-columns:1fr;height:auto;padding:.9rem}
+.proj.wide.site .proj-shots img{aspect-ratio:4/3;object-position:top center}
+@media(max-width:860px){.proj-row{grid-template-columns:1fr}.proj.wide.site .proj-shots img{aspect-ratio:16/10}}
