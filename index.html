@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#FCFCFA">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
-<link rel="stylesheet" href="assets/gallery.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="assets/gallery.css?v=10">
 </head>
 <body class="dir-fresh">
 <header class="bar">
@@ -47,8 +47,14 @@
     <h2>أعمال <span class="hl2">مختارة</span></h2>
     <p>تصميمات لبراندات ومشاريع حقيقية.</p>
   </div>
-    <div class="gal-filters"><button data-f="all" class="on">الكل</button><button data-f="ads" class="">حملات إعلانية</button><button data-f="social" class="">سوشيال ميديا</button><button data-f="tabarak" class="">منتجات تبارك</button><button data-f="logos" class="">لوجوهات وهوية</button><button data-f="concept" class="">كونسبت آرت</button></div>
+    <div class="gal-filters"><a href="#works" class="on">الكل</a><a href="#sec-ads">حملات إعلانية</a><a href="#sec-social">سوشيال ميديا</a><a href="#sec-tabarak">منتجات تبارك</a><a href="#sec-logos">لوجوهات وهوية بصرية</a><a href="#sec-concept">كونسبت آرت وشخصيات</a></div>
     <p class="gal-count"></p>
+  <div class="gal-group" id="sec-ads">
+    <div class="gal-ghead">
+      <h3>حملات إعلانية</h3>
+      <span class="gal-gcount">31 عمل</span>
+      <p>بوسترات وحملات لبراندات ومطاعم — إعلانات مدفوعة اشتغلت.</p>
+    </div>
     <div class="gal">
       <figure class="g-item" data-cat="ads"><img src="assets/ads/01.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
       <figure class="g-item" data-cat="ads"><img src="assets/ads/02.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
@@ -81,6 +87,15 @@
       <figure class="g-item" data-cat="ads"><img src="assets/ads/29.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
       <figure class="g-item" data-cat="ads"><img src="assets/ads/30.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
       <figure class="g-item" data-cat="ads"><img src="assets/ads/31.jpg" alt="حملة إعلانية" loading="lazy"><figcaption>حملة إعلانية</figcaption></figure>
+    </div>
+  </div>
+  <div class="gal-group" id="sec-social">
+    <div class="gal-ghead">
+      <h3>سوشيال ميديا</h3>
+      <span class="gal-gcount">13 عمل</span>
+      <p>بوستات وقوالب سوشيال ميديا بشكل ثابت.</p>
+    </div>
+    <div class="gal">
       <figure class="g-item" data-cat="social"><img src="assets/social/01.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
       <figure class="g-item" data-cat="social"><img src="assets/social/02.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
       <figure class="g-item" data-cat="social"><img src="assets/social/03.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
@@ -94,6 +109,15 @@
       <figure class="g-item" data-cat="social"><img src="assets/social/11.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
       <figure class="g-item" data-cat="social"><img src="assets/social/12.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
       <figure class="g-item" data-cat="social"><img src="assets/social/13.jpg" alt="سوشيال ميديا" loading="lazy"><figcaption>سوشيال ميديا</figcaption></figure>
+    </div>
+  </div>
+  <div class="gal-group" id="sec-tabarak">
+    <div class="gal-ghead">
+      <h3>منتجات تبارك</h3>
+      <span class="gal-gcount">37 عمل</span>
+      <p>تصميمات منتجات وبوستات لمتجر تبارك.</p>
+    </div>
+    <div class="gal">
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/01.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/02.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/03.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
@@ -131,15 +155,34 @@
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/35.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/36.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
       <figure class="g-item" data-cat="tabarak"><img src="assets/tabarak/37.jpg" alt="تصميم منتج" loading="lazy"><figcaption>تصميم منتج</figcaption></figure>
+    </div>
+  </div>
+  <div class="gal-group" id="sec-logos">
+    <div class="gal-ghead">
+      <h3>لوجوهات وهوية بصرية</h3>
+      <span class="gal-gcount">6 عمل</span>
+      <p>لوجو وهوية كاملة لكل براند.</p>
+    </div>
+    <div class="gal">
       <figure class="g-item" data-cat="logos"><img src="assets/logos/01.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
       <figure class="g-item" data-cat="logos"><img src="assets/logos/02.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
       <figure class="g-item" data-cat="logos"><img src="assets/logos/03.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
       <figure class="g-item" data-cat="logos"><img src="assets/logos/04.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
       <figure class="g-item" data-cat="logos"><img src="assets/logos/05.jpg" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
       <figure class="g-item" data-cat="logos"><img src="assets/logos/06.png" alt="لوجو وهوية" loading="lazy"><figcaption>لوجو وهوية</figcaption></figure>
+    </div>
+  </div>
+  <div class="gal-group" id="sec-concept">
+    <div class="gal-ghead">
+      <h3>كونسبت آرت وشخصيات</h3>
+      <span class="gal-gcount">2 عمل</span>
+      <p>شخصيات وكونسبت للألعاب والحملات.</p>
+    </div>
+    <div class="gal">
       <figure class="g-item" data-cat="concept"><img src="assets/concept/01.jpg" alt="كونسبت آرت" loading="lazy"><figcaption>كونسبت آرت</figcaption></figure>
       <figure class="g-item" data-cat="concept"><img src="assets/concept/02.jpg" alt="كونسبت آرت" loading="lazy"><figcaption>كونسبت آرت</figcaption></figure>
     </div>
+  </div>
   </section>
 
 <section class="wrap projects" id="projects">
@@ -213,6 +256,6 @@
 </section>
 </main>
 <footer class="foot"><div class="wrap foot-in"><span>© ٢٠٢٦ أنس أسامة</span><span>مصمم يبقى مبرمج</span></div></footer>
-<script src="assets/gallery.js?v=9"></script>
+<script src="assets/gallery.js?v=10"></script>
 </body>
 </html>

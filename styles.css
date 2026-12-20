@@ -124,3 +124,13 @@ h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.02em}
  .proj-shots{height:200px}
  .proj-shots.s img{object-fit:cover;object-position:top}
 }
+/* ---- works as labelled sections ---- */
+.gal-filters a{font-size:.82rem;font-weight:700;padding:.48rem 1rem;border-radius:100px;border:1px solid var(--line);background:transparent;color:inherit;text-decoration:none;transition:.22s;opacity:.75}
+.gal-filters a:hover{opacity:1;border-color:#C9CFE8}
+.gal-filters a.on{background:var(--blue);border-color:var(--blue);color:#fff;opacity:1}
+.gal-group{scroll-margin-top:92px;margin-bottom:3.2rem}
+.gal-ghead{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin-bottom:1.1rem;padding-bottom:.85rem;border-bottom:1px solid var(--line)}
+.gal-ghead h3{font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.gal-gcount{font-size:.72rem;font-weight:800;color:var(--blue);background:#F2F4FF;padding:.25rem .7rem;border-radius:100px}
+.gal-ghead p{font-size:.85rem;color:var(--muted);flex:1;min-width:220px;margin:0}
+@media(max-width:720px){.gal-ghead{margin-bottom:.9rem}.gal-group{margin-bottom:2.4rem}}
