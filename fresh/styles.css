@@ -94,7 +94,7 @@ h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.02em}
 .proj-shots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:.9rem;background:#F4F5F7;height:250px}
 .proj-shots img{width:100%;height:100%;border-radius:12px;display:block;background:#fff}
 .proj-shots.g img{object-fit:cover}
-.proj-shots.s img{object-fit:contain}
+.proj-shots.s img{object-fit:cover;object-position:top}
 .proj-body{padding:1.5rem 1.6rem 1.7rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
 .proj-body h3{font-size:1.35rem}
 .proj-body p{color:#4A5160;font-size:.92rem;flex:1}
